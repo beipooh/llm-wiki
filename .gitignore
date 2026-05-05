@@ -1,30 +1,9 @@
 # === 忽略一切 ===
 /*
 
-# === 只跟踪这些目录和文件 ===
-!/raw/
-!/wiki/
-!/output/
-!/skills/
-!/CLAUDE.md
-!/AGENTS.md
+# === 只跟踪这些 ===
+!/git/
 !/.gitignore
-
-# === raw中排除空目录 ===
-/raw/01-Daily/
-/raw/10-Work/
-/raw/20-Tech/
-/raw/30-Life/
-/raw/80-Templates/
-/raw/90-Attachments/
-/raw/95-Archive/
-
-# === Obsidian 配置（不跟踪） ===
-.obsidian/
-
-# === Claude 配置（不跟踪） ===
-.claude/
-.claudian/
 
 # === macOS ===
 .DS_Store
