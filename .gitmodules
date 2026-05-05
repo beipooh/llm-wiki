@@ -1,0 +1,3 @@
+[submodule "git/llm-wiki-forked"]
+	path = git/llm-wiki-forked
+	url = https://github.com/beipooh/llm-wiki-forked.git
